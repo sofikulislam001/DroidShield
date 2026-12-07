@@ -37,3 +37,6 @@ On GitHub: **Actions → Android APK Build → latest run → Artifacts → Droi
 - Version: 1.0.0 (versionCode 1)
 
 Keep the same application ID and signing key for future updates, and increment versionCode for each release.
+
+
+<!-- Build trigger: 2026-12-07T19:17:10.723Z -->
